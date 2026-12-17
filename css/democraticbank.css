@@ -4,7 +4,7 @@
     padding: 0;
 }
 
-#banknav {
+nav#banknav {
     background-color: #001aff;
     padding: 12px 20px;
     border-radius: 0;
@@ -12,19 +12,24 @@
 
 }
 
-#banknav ul {
+nav#banknav ul {
     list-style-type: none;
-    margin: 0;
-    padding: 0;
-    display: inline-block;
+    display: flex;
+    justify-content: left;
+    align-items: left;
     gap: 100px;
-    justify-content:center;
-    align-items:center;
 }
 
-#banknav ul li a {
+nav#banknav ul li a {
     color: #FFFFFF;
-    text-align: center;
     text-transform: uppercase;
     font-weight: 600;
+    text-decoration: none;
+}
+
+
+
+
+section#WelcomeSection{
+    
 }
