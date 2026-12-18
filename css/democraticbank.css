@@ -4,7 +4,7 @@
     padding: 0;
 }
 
-nav#banknav {
+#banknav {
     background-color: #001aff;
     padding: 12px 20px;
     border-radius: 0;
@@ -12,7 +12,7 @@ nav#banknav {
 
 }
 
-nav#banknav ul {
+#banknav ul {
     list-style-type: none;
     display: flex;
     justify-content: left;
@@ -20,7 +20,7 @@ nav#banknav ul {
     gap: 100px;
 }
 
-nav#banknav ul li a {
+#banknav ul li a {
     color: #FFFFFF;
     text-transform: uppercase;
     font-weight: 600;
