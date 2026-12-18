@@ -11,7 +11,7 @@ include_once 'validatemembers.php';
     <meta charset="UTF-8">
     <title>Become a Member - Democratic Bank</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/homepage.css">
+    <link rel="stylesheet" href="../css/democraticbank.css">
     <script src="../js/employeevalidation.js" defer></script>
     <script src="../js/main.js" defer></script>
 </head>
