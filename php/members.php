@@ -32,13 +32,23 @@ include_once 'validatemembers.php';
 
     <main class="form-page">
         <section class="form-card">
+<<<<<<< Updated upstream
             <h1>Sign up and become a member</h1>
             <p class="form-intro">Complete the details below and our team will be in touch.</p>
+=======
+            <header class="form-head">
+                <img class="form-badge" src="../images/bank-member-logo.png" alt="">
+                <span class="form-kicker">Membership application</span>
+                <h1>Sign up and become a member</h1>
+                <p class="form-intro">Complete the details below and our team will be in touch.</p>
+            </header>
+>>>>>>> Stashed changes
 
             <!-- The onsubmit attribute calls validateForm() before the form is submitted. -->
             <form method="post" action="student_reflector.php" onsubmit="return validateForm()">
                 <p id="clientMsg" class="error"></p>
 
+<<<<<<< Updated upstream
                 <label for="name">Name</label>
                 <input type="text" id="name" name="name" required maxlength="50"
                        value="<?php echo htmlspecialchars($name); ?>">
@@ -53,6 +63,36 @@ include_once 'validatemembers.php';
                 <input type="email" id="email" name="email" required
                        value="<?php echo htmlspecialchars($email); ?>">
                 <span class="error"><?php echo $emailErr; ?></span>
+=======
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="name">Full name</label>
+                        <input type="text" id="name" name="name" required maxlength="50"
+                               autocomplete="name" placeholder="Your full name"
+                               value="<?php echo htmlspecialchars($name); ?>">
+                        <span class="error"><?php echo $nameErr; ?></span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="phonenumber">Phone number</label>
+                        <input type="number" id="phonenumber" name="number" required
+                               inputmode="numeric" autocomplete="tel" placeholder="473XXXXXX"
+                               value="<?php echo htmlspecialchars($number); ?>">
+                        <span class="field-hint">Start with 473, followed by 6 digits.</span>
+                        <span class="error"><?php echo $numberErr; ?></span>
+                    </div>
+
+                    <div class="form-field full">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" required
+                               autocomplete="email" placeholder="you@example.com"
+                               value="<?php echo htmlspecialchars($email); ?>">
+                        <span class="error"><?php echo $emailErr; ?></span>
+                    </div>
+                </div>
+
+                <p class="form-note">We use these details only to process your membership request and contact you about your account.</p>
+>>>>>>> Stashed changes
 
                 <div class="form-actions">
                     <button type="submit">Submit</button>
