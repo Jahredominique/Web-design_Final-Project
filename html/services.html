@@ -3,68 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/homepage.css">   
+    <title>Democratic Bank | Services</title>
+    <link rel="stylesheet" href="../css/democraticbank.css">
+    <script src="../js/main.js" defer></script>
 </head>
 <body>
-    
     <nav class="banknav">
-        <!--My AI generated logo here-->
-        
+        <!-- Inverted Democratic Bank logo at the left of the top navigation bar. -->
+        <a class="brand" href="index.html">
+            <img src="../images/democratic-bank-logo-inverted-transparent (1).png" alt="Democratic Bank">
+            <span>Democratic Bank</span>
+        </a>
         <ul>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutus.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
+        <button class="theme-toggle" type="button" onclick="toggleDarkMode()" aria-label="Switch to dark mode">☾</button>
     </nav>
-    
+
     <main>
         <section class="service">
             <h1>Our Services</h1>
-            <p>Randum hog about services here</p>
+            <p>Banking made simple, secure and convenient for everyone.</p>
         </section>
 
         <section class="currentservice">
             <article>
-                <a href="php/members.php"><h2>Become a Member</h2></a>
-                <p>Insert about becoming a member here--</p>               
+                <a href="../php/members.php"><h2>Become a Member</h2></a>
+                <p>Join Democratic Bank and enjoy secure, accessible everyday banking.</p>
+                <img class="service-img" src="../images/bank-member-logo.png" alt="member">
             </article>
-            <!--My random AI generated image here-->
 
             <article>
-                <a href="php/members.php"><h2>Become an employee</h2></a>
-                <p>Insert about becoming a employee here--</p>               
+                <a href="../php/employees.php"><h2>Become an Employee</h2></a>
+                <p>Build a rewarding career helping our community manage its money.</p>
+                <img class="service-img" src="../images/bank-employee-logo.png" alt="employee">
             </article>
-            <!--My random AI generated image here-->
         </section>
 
         <section class="comingsoon">
             <article><h2 class="coming">COMING SOON</h2></article>
-            
+
             <article>
-                <h2>Get a debit Card</h2>
-                <p>Insert about getting a debit card here--</p>               
+                <h2>Get a Debit Card</h2>
+                <p>Spend and withdraw securely with a Democratic Bank debit card.</p>
+                <img class="service-img" src="../images/bank-debit-card-logo.png" alt="debit card">
             </article>
-            <!--My random AI generated image here-->
 
             <article>
                 <h2>Get a Credit Card</h2>
-                <p>Insert about getting a debit card here--</p>               
+                <p>Enjoy flexible payments with a card designed around your needs.</p>
+                <img class="service-img" src="../images/bank-credit-card-logo.png" alt="credit card">
             </article>
-            <!--My random AI generated image here-->
 
             <article>
-                <h2>Get a loan</h2>
-                <p>Insert about getting a loan here--</p>               
+                <h2>Get a Loan</h2>
+                <p>Plan for the future with responsible personal and business loans.</p>
+                <img class="service-img" src="../images/bank-loan-logo.png" alt="loan">
             </article>
-            <!--My random AI generated image here-->
         </section>
     </main>
-    
+
     <footer>
-        <h2>DEMOCRATIC BANK</h2>
-        <p>About Us | Contact Us | Privacy Policy | Terms & Conditions</p>
-        <p>&copy; 2026 Democratic Bank. All Rights Reserved.</p>
+        <div>
+            <h2>DEMOCRATIC BANK</h2>
+            <p class="footer-links">
+                <a href="aboutus.html">About Us</a> |
+                <a href="contact.html">Contact Us</a> |
+                <button class="policy-btn" type="button" onclick="openPolicy('privacy')">Privacy Policy</button> |
+                <button class="policy-btn" type="button" onclick="openPolicy('terms')">Terms &amp; Conditions</button>
+            </p>
+            <p>&copy; <span id="year">2026</span> Democratic Bank. All Rights Reserved.</p>
+        </div>
+        <img class="footer-logo" src="../images/democratic-bank-logo-inverted-transparent (1).png" alt="Democratic Bank">
     </footer>
+
+    <div class="policy-modal" id="policyModal" onclick="closePolicy(event)">
+        <div class="policy-card">
+            <h2 id="policyTitle">Privacy Policy</h2>
+            <div id="policyBody"></div>
+            <button class="policy-btn" type="button" onclick="closePolicy(event)">Close</button>
+        </div>
+    </div>
 </body>
 </html>

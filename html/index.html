@@ -3,18 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/homepage.css">
+    <title>Democratic Bank | Home</title>
+    <link rel="stylesheet" href="../css/democraticbank.css">
+    <script src="../js/main.js" defer></script>
 </head>
 <body>
     <nav class="banknav">
-        <!--My AI generated logo here-->        
+        <!-- Inverted Democratic Bank logo at the left of the top navigation bar. -->
+        <a class="brand" href="index.html">
+            <img src="../images/democratic-bank-logo-inverted-transparent (1).png" alt="Democratic Bank">
+            <span>Democratic Bank</span>
+        </a>
         <ul>
+            <li><a href="index.html">Home</a></li>
             <li><a href="aboutus.html">About</a></li>
             <li><a href="services.html">Services</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
+        <button class="theme-toggle" type="button" onclick="toggleDarkMode()" aria-label="Switch to dark mode">☾</button>
     </nav>
+
     <main>
         <section class="WelcomeSection">
             <h1>Welcome</h1>
@@ -27,65 +35,78 @@
             <article class="leftsideA">
                 <h3>Security</h3>
                 <p>Security is one of our bank's top priorities. Our website is designed to protect customers' personal and financial information through secure login systems, data encryption and account protection measures. These features help prevent unauthorized access and ensure that customers can safely manage their money and perform online transactions with confidence.</p>
+                <img src="../images/bank-security-logo.png" alt="security" class="logoleft">
             </article>
-
 
             <article class="rightsideA">
                 <h3>Convenience</h3>
                 <p>Our bank website provides customers with a convenient way to access banking services anytime and anywhere. Customers can easily check their account balances, view transaction history, access banking information and manage their finances without having to visit a physical bank branch. This saves time and makes everyday banking easier and more accessible.</p>
+                <img src="../images/bank-convenience-logo.png" alt="convenience" class="logoright">
             </article>
-
 
             <article class="leftsideA">
                 <h3>Reliability</h3>
                 <p>We aim to provide a reliable banking website that customers can depend on whenever they need access to their financial information. Our website is designed to provide consistent performance, accurate information and smooth navigation. By maintaining dependable services, we help customers feel confident when accessing their accounts and carrying out banking activities.</p>
+                <img src="../images/bank-reliability-logo.png" alt="reliability" class="logoleft">
             </article>
-
 
             <article class="rightsideA">
                 <h3>Customer Care</h3>
                 <p>Customer satisfaction is an important part of our banking services. Our website provides customers with access to helpful support, contact information and guidance to assist them with any questions or difficulties they may experience. We are committed to responding to customer concerns, resolving issues and ensuring that every customer receives friendly and professional assistance.</p>
+                <img src="../images/bank-customer-care-logo.png" alt="customer care" class="logoright">
             </article>
-
-        </section>  
+        </section>
 
         <section class="aboutwe">
-            
             <article class="aboutheading">
                 <h2>About us</h2>
                 <p>If you want to see more about us, <a href="aboutus.html"> here</a></p>
             </article>
-            
+
             <section class="aboutcontent">
-                <article>
+                <article class="aboutmaterial">
                     <h3>Who We Are</h3>
                     <p>Democratic Bank is a community-focused financial institution dedicated to providing fair, accessible banking services for individuals and families.</p>
                 </article>
-                <article>
+                <article class="aboutmaterial">
                     <h3>Our Mission</h3>
                     <p>We empower our customers with secure tools and honest guidance so they can make confident financial decisions every day.</p>
                 </article>
-                <article>
+                <article class="aboutmaterial">
                     <h3>Our Promise</h3>
                     <p>We put people first by delivering transparent services, dependable support, and banking solutions that grow with you.</p>
                 </article>
             </section>
-
         </section>
 
         <section class="services">
             <article class="serviceheading">
                 <h2>Services</h2>
             </article>
-            
-            <p>Experience banking made simple, secure and convenient with our exceptional financial services! We are committed to providing our customers with reliable banking solutions, easy access to their finances and outstanding customer support. Whether you want to manage your money, access important banking information or get assistance with your banking needs, our website makes it easier than ever. With security, convenience and customer satisfaction at the heart of everything we do, you can trust us to put your financial needs first. Your money, your future, our priority!</p>
+            <p>Experience banking made simple, secure and convenient with our exceptional financial services! We are committed to providing our customers with reliable banking solutions, easy access to their finances and outstanding customer support. Whether you want to manage your money, access important banking information or get assistance with your banking needs, our website makes it easier than ever. With security, convenience and customer satisfaction at the heart of everything we do, you can trust us to put your financial needs first. Your money, your future, our priority! To learn more about our services, <a href="services.html">click here!</a></p>
         </section>
     </main>
 
     <footer>
-        <h2>DEMOCRATIC BANK</h2>
-        <p>About Us | Contact Us | Privacy Policy | Terms & Conditions</p>
-        <p>&copy; 2026 Democratic Bank. All Rights Reserved.</p>
+        <div>
+            <h2>DEMOCRATIC BANK</h2>
+            <p class="footer-links">
+                <a href="aboutus.html">About Us</a> |
+                <a href="contact.html">Contact Us</a> |
+                <button class="policy-btn" type="button" onclick="openPolicy('privacy')">Privacy Policy</button> |
+                <button class="policy-btn" type="button" onclick="openPolicy('terms')">Terms &amp; Conditions</button>
+            </p>
+            <p>&copy; <span id="year">2026</span> Democratic Bank. All Rights Reserved.</p>
+        </div>
+        <img class="footer-logo" src="../images/democratic-bank-logo-inverted-transparent (1).png" alt="Democratic Bank">
     </footer>
+
+    <div class="policy-modal" id="policyModal" onclick="closePolicy(event)">
+        <div class="policy-card">
+            <h2 id="policyTitle">Privacy Policy</h2>
+            <div id="policyBody"></div>
+            <button class="policy-btn" type="button" onclick="closePolicy(event)">Close</button>
+        </div>
+    </div>
 </body>
 </html>

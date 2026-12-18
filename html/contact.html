@@ -3,57 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/homepage.css">
+    <title>Democratic Bank | Contact</title>
+    <link rel="stylesheet" href="../css/democraticbank.css">
+    <script src="../js/main.js" defer></script>
 </head>
 <body>
     <nav class="banknav">
-        <!--My AI generated logo here-->
-        
+        <!-- Inverted Democratic Bank logo at the left of the top navigation bar. -->
+        <a class="brand" href="index.html">
+            <img src="../images/democratic-bank-logo-inverted-transparent (1).png" alt="Democratic Bank">
+            <span>Democratic Bank</span>
+        </a>
         <ul>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutus.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
-
-        
+        <button class="theme-toggle" type="button" onclick="toggleDarkMode()" aria-label="Switch to dark mode">☾</button>
     </nav>
 
-    <section class="WelcomeSection">
-        <h1>We're Here to Help</h1>
-        <p>Have a question? Get in touch with us.</p>
-    </section>
-
-
-    <section class="contactcontainer">
-
-        <h2>Get in Touch</h2>
-
-        <section class="contactinfo">
-            <article>
-                <h3>Our Address</h3>
-                <p>...</p>
-            </article>
-            <article>
-                <h3>Call Us</h3>
-                <p>...</p>
-            </article>
-            <article>
-                <h3>Email Us</h3>
-                <p>...</p>
-            </article>
-            <article>
-                <h3>Opening Hours</h3>
-                <p>...</p>
-            </article>
+    <main>
+        <section class="WelcomeSection">
+            <h1>We're Here to Help</h1>
+            <p>Have a question? Get in touch with us.</p>
         </section>
 
-    </section>
+        <section class="contactcontainer">
+            <h2>Get in Touch</h2>
+            <section class="contactinfo">
+                <article>
+                    <h3>Our Address</h3>
+                    <p>...</p>
+                </article>
+                <article>
+                    <h3>Call Us</h3>
+                    <p>...</p>
+                </article>
+                <article>
+                    <h3>Email Us</h3>
+                    <p>...</p>
+                </article>
+                <article>
+                    <h3>Opening Hours</h3>
+                    <p>...</p>
+                </article>
+            </section>
+        </section>
+    </main>
 
     <footer>
-        <h2>DEMOCRATIC BANK</h2>
-        <p>About Us | Contact Us | Privacy Policy | Terms & Conditions</p>
-        <p>&copy; 2026 Democratic Bank. All Rights Reserved.</p>
+        <div>
+            <h2>DEMOCRATIC BANK</h2>
+            <p class="footer-links">
+                <a href="aboutus.html">About Us</a> |
+                <a href="contact.html">Contact Us</a> |
+                <button class="policy-btn" type="button" onclick="openPolicy('privacy')">Privacy Policy</button> |
+                <button class="policy-btn" type="button" onclick="openPolicy('terms')">Terms &amp; Conditions</button>
+            </p>
+            <p>&copy; <span id="year">2026</span> Democratic Bank. All Rights Reserved.</p>
+        </div>
+        <img class="footer-logo" src="../images/democratic-bank-logo-inverted-transparent (1).png" alt="Democratic Bank">
     </footer>
+
+    <div class="policy-modal" id="policyModal" onclick="closePolicy(event)">
+        <div class="policy-card">
+            <h2 id="policyTitle">Privacy Policy</h2>
+            <div id="policyBody"></div>
+            <button class="policy-btn" type="button" onclick="closePolicy(event)">Close</button>
+        </div>
+    </div>
 </body>
 </html>

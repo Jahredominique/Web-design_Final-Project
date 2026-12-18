@@ -3,62 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/homepage.css">
+    <title>Democratic Bank | About Us</title>
+    <link rel="stylesheet" href="../css/democraticbank.css">
+    <script src="../js/main.js" defer></script>
 </head>
-
 <body>
     <nav class="banknav">
-        <!--My AI generated logo here-->
-        
+        <!-- Inverted Democratic Bank logo at the left of the top navigation bar. -->
+        <a class="brand" href="index.html">
+            <img src="../images/democratic-bank-logo-inverted-transparent (1).png" alt="Democratic Bank">
+            <span>Democratic Bank</span>
+        </a>
         <ul>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutus.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
+        <button class="theme-toggle" type="button" onclick="toggleDarkMode()" aria-label="Switch to dark mode">☾</button>
     </nav>
 
     <main>
-        
         <h1 id="learn">Learn About Us</h1>
-        
+
         <section class="about">
-            <article class="leftside">
+            <article class="leftsideB">
                 <h2 class="aboutopic">Where did we come from?</h2>
-                <p>Insert AI generated history here--</p>               
+                <p>Democratic Bank was established with the goal of making banking more accessible, reliable and convenient for individuals, families and businesses. Built on the principles of trust, integrity and financial responsibility, the bank aims to provide customers with dependable financial services that support their everyday needs and long-term goals. Over time, Democratic Bank has developed its commitment to modern banking solutions, customer satisfaction and financial growth. By embracing innovation while maintaining traditional banking values, we strive to create lasting relationships with our customers and contribute positively to the financial development of our community.</p>
             </article>
-            <!--My random AI generated image here-->
+            <div class="shuffler" data-pictures='["bank-security-logo.png", "bank-security-logo-inverse.png", "bank-reliability-logo.png"]'>
+                <img src="../images/bank-security-logo.png" alt="security">
+                <p>Picture 1 of 3</p>
+                <button class="shuffle-btn" type="button" onclick="shufflePicture(this)">Next picture</button>
+            </div>
         </section>
-        
+
         <section class="about">
-            <article class="rightside">
+            <article class="rightsideB">
                 <h2 class="aboutopic">Our Mission</h2>
-                <p>Insert AI generated sumn about mission statement here--</p>               
+                <p>Our mission at Democratic Bank is to provide secure, reliable and accessible financial services that empower individuals, families and businesses to achieve their financial goals. We are committed to delivering exceptional customer service, maintaining the highest standards of integrity and ensuring that every customer feels valued and respected. Through innovative banking solutions, responsible financial practices and a customer-focused approach, we aim to simplify banking and make managing money easier for everyone. We believe that financial success begins with opportunity, and our purpose is to provide the support and resources necessary for our customers to build a more secure financial future.</p>
             </article>
-            <article><!--My random AI generated image here--></article>
+            <div class="shuffler" data-pictures='["bank-convenience-logo.png", "bank-convenience-logo-inverse.png", "bank-reliability-logo-inverse.png"]'>
+                <img src="../images/bank-convenience-logo.png" alt="convenience">
+                <p>Picture 1 of 3</p>
+                <button class="shuffle-btn" type="button" onclick="shufflePicture(this)">Next picture</button>
+            </div>
         </section>
 
         <section class="about">
-            <article class="leftside">
+            <article class="leftsideB">
                 <h2 class="aboutopic">Our Vision</h2>
-                <p>Insert AI generated sumn about vision statement here--</p>               
+                <p>Our vision is to become a leading and trusted financial institution recognized for excellence, innovation and outstanding customer service. Democratic Bank aspires to create a banking environment where customers can confidently manage their finances, access opportunities and achieve financial independence. We aim to embrace technological advancements, improve the accessibility of our services and continuously adapt to the changing financial needs of society. By building strong relationships, encouraging financial growth and maintaining our commitment to transparency and accountability, we envision a future where Democratic Bank plays an important role in strengthening individuals, businesses and the wider community.</p>
             </article>
-            <article><!--My random AI generated image here--></article>
+            <div class="shuffler" data-pictures='["bank-reliability-logo.png", "bank-reliability-logo-inverse.png", "bank-security-logo-inverse.png"]'>
+                <img src="../images/bank-reliability-logo.png" alt="reliability">
+                <p>Picture 1 of 3</p>
+                <button class="shuffle-btn" type="button" onclick="shufflePicture(this)">Next picture</button>
+            </div>
         </section>
 
         <section class="about">
-            <article class="rightside">
+            <article class="rightsideB">
                 <h2 class="aboutopic">Our service to you</h2>
-                <p>Insert AI generated sumn about how good the services and also a link to the services page here--</p>               
+                <p>At Democratic Bank, serving the public goes beyond providing basic banking services; it means making a meaningful difference in the lives of the people and communities we serve. We offer financial solutions designed to meet a variety of needs, including savings accounts, personal loans, business banking and convenient online banking services. We are committed to treating every customer with respect, providing helpful financial guidance and ensuring that our services remain accessible and dependable. We also recognize the importance of financial education and community development, encouraging responsible saving, informed financial decisions and opportunities for economic growth. Through our dedication to customer care, security and community involvement, Democratic Bank strives to be more than just a place to manage money; we aim to be a reliable partner in the financial progress of the public. To see what we offer, <a href="services.html">view our services here</a>.</p>
             </article>
-            <article><!--My random AI generated image here--></article>
+            <div class="shuffler" data-pictures='["bank-customer-care-logo.png", "bank-customer-care-logo-inverse.png", "bank-convenience-logo-inverse.png"]'>
+                <img src="../images/bank-customer-care-logo.png" alt="customer care">
+                <p>Picture 1 of 3</p>
+                <button class="shuffle-btn" type="button" onclick="shufflePicture(this)">Next picture</button>
+            </div>
         </section>
     </main>
 
     <footer>
-        <h2>DEMOCRATIC BANK</h2>
-        <p>About Us | Contact Us | Privacy Policy | Terms & Conditions</p>
-        <p>&copy; 2026 Democratic Bank. All Rights Reserved.</p>
+        <div>
+            <h2>DEMOCRATIC BANK</h2>
+            <p class="footer-links">
+                <a href="aboutus.html">About Us</a> |
+                <a href="contact.html">Contact Us</a> |
+                <button class="policy-btn" type="button" onclick="openPolicy('privacy')">Privacy Policy</button> |
+                <button class="policy-btn" type="button" onclick="openPolicy('terms')">Terms &amp; Conditions</button>
+            </p>
+            <p>&copy; <span id="year">2026</span> Democratic Bank. All Rights Reserved.</p>
+        </div>
+        <img class="footer-logo" src="../images/democratic-bank-logo-inverted-transparent (1).png" alt="Democratic Bank">
     </footer>
+
+    <div class="policy-modal" id="policyModal" onclick="closePolicy(event)">
+        <div class="policy-card">
+            <h2 id="policyTitle">Privacy Policy</h2>
+            <div id="policyBody"></div>
+            <button class="policy-btn" type="button" onclick="closePolicy(event)">Close</button>
+        </div>
+    </div>
 </body>
 </html>
