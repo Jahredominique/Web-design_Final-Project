@@ -1,0 +1,106 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+nav.banknav{
+    background-color: blue;
+}
+
+nav.banknav ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 100px;
+}
+
+nav.bankanv a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.WelcomeSection{
+    background: ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.WelcomeSection h1{
+    color: #ffffff;
+    font-size: 66px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.WelcomeSection p{
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 200;
+}
+
+.joinus{
+    background-color: #ffffff;
+    border-top: 1px solid #636277;
+    border-bottom: 1px solid #636277; 
+}
+
+nav.banknav{
+    background-color: blue;
+}
+
+nav.banknav ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 100px;
+}
+
+nav.bankanv a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.WelcomeSection{
+    background: ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.WelcomeSection h1{
+    color: #ffffff;
+    font-size: 66px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.WelcomeSection p{
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 200;
+}
+
+.joinus{
+    background-color: #ffffff;
+    border-top: 1px solid #636277;
+    border-bottom: 1px solid #636277; 
+}
+
+body{
+    background-color: black;
+}
+
+
+
+
+
