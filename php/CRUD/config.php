@@ -1,10 +1,10 @@
 <?php
 /* Database credentials. Assuming you are running MySQL
 server with default setting (user 'root' with no password) */
-define('DB_SERVER', 'mysql-16ad4514-jahreddominique127-710b.d.aivencloud.com');
+define('DB_SERVER', 'mysql-13eaa4a6-jahreddominique127-710b.d.aivencloud.com');
 define('DB_USERNAME', 'avnadmin');
-define('DB_PASSWORD', 'AVNS_VwObMyDZD5YSyUlJkPY');
-define('DB_NAME', 'demo'); 
+define('DB_PASSWORD', 'AVNS_2AncTsKGefzVAAD1Sci');
+define('DB_NAME', 'defaultdb'); 
 define('DB_PORT', '13812');
 
 /* Attempt to connect to MySQL database */
